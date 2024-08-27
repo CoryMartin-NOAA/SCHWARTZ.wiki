@@ -2,8 +2,8 @@ Instructions on setting up a tunnel and using it to edit/work in VSCode but on H
 
 # Windows
 
-<MYPORT> is your assigned Hera tunnel port
-<USERNAME> is your NOAA username
+"`<MYPORT>`" is your assigned Hera tunnel port
+"`<USERNAME>`" is your NOAA username
 
 1. Open Powershell
 2. `ssh -m hmac-sha2-512-etm@openssh.com -L<MYPORT>:localhost:<MYPORT> <USERNAME>@hera-rsa.princeton.rdhpcs.noaa.gov`
